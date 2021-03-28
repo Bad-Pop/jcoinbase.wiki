@@ -2,6 +2,8 @@
 - [Home](https://github.com/Bad-Pop/jcoinbase/wiki)
 - [Get started](https://github.com/Bad-Pop/jcoinbase/wiki/Get-started)
 - [Features and roadmap](https://github.com/Bad-Pop/jcoinbase/wiki/Features-and-roadmap)
+- API
+  - [CallResult](https://github.com/Bad-Pop/jcoinbase/wiki/CallResult)
 
 ## Useful links
 - [Website](https://bad-pop.github.io/jcoinbase/)
