@@ -1,3 +1,0 @@
-# Get started
-
-This page is under development...

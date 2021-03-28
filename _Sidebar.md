@@ -1,3 +1,8 @@
+## Documentation
+- [Home](https://github.com/Bad-Pop/jcoinbase/wiki)
+- [Get started](https://github.com/Bad-Pop/jcoinbase/wiki/Get-started)
+- [Features and roadmap](https://github.com/Bad-Pop/jcoinbase/wiki/Features-and-roadmap)
+
 ## Useful links
 - [Website](https://bad-pop.github.io/jcoinbase/)
 - [Sonar Qube](https://sonarcloud.io/dashboard?id=JCoinbase)
