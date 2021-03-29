@@ -8,8 +8,8 @@
   - [CallResult](https://github.com/Bad-Pop/jcoinbase/wiki/CallResult)
 
 ## Useful links
-- [Website](https://bad-pop.github.io/jcoinbase/)
-- [Sonar Qube](https://sonarcloud.io/dashboard?id=JCoinbase)
-- [Javadoc](https://bad-pop.github.io/jcoinbase/sites/javadoc/)
-- [Jacoco reports](https://bad-pop.github.io/jcoinbase/sites/jacoco/)
-- [Maven reports](https://bad-pop.github.io/jcoinbase/sites/mvn/)
+- :globe_with_meridians: [Website](https://bad-pop.github.io/jcoinbase/)
+- :globe_with_meridians: [Sonar Qube](https://sonarcloud.io/dashboard?id=JCoinbase)
+- :open_book: [Javadoc](https://bad-pop.github.io/jcoinbase/sites/javadoc/)
+- :open_book: [Jacoco reports](https://bad-pop.github.io/jcoinbase/sites/jacoco/)
+- :open_book: [Maven reports](https://bad-pop.github.io/jcoinbase/sites/mvn/)
