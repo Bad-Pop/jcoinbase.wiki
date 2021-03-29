@@ -34,6 +34,8 @@ Then, you can simply call Coinbase resources like that :
 CallResult<Seq<CoinbaseError>, User> currentUser = client.user().getCurrentUser();  
 ```
 
+_For further information on the CallResult class, please take a look at : [the CallResult documentation](https://github.com/Bad-Pop/jcoinbase/wiki/CallResult)_
+
 Please note that, by default, returned values use Vavr data types for objects like `Collections` or `Option`.  
 So if you don't want to use Vavr, you can always get java objects via the api.
 
