@@ -13,12 +13,26 @@ For example, if a method returns a `CallResult<Seq<CoinbaseError>, User>`, then 
 ```java
 CallResult<Seq<CoinbaseError>, User> currentUser = client.user().getCurrentUser();
 
-currentUser.get(); //Get the user. Throws exception if this is a failure
-currentUser.getOrNull(); //Get the user or return null if this is a failure
-currentUser.getOrElse(User.builder()[...].build()); //Get the user or return the given user if this is a failure
-currentUser.getOrElse(() -> myInstruction()) //Get the user or execute myInstruction() if this is a failure
-currentUser.getOrElseThrow(() -> new RuntimeException()); //Get the user or throws a new exception if this is a failure
-currentUser.getOrElseTry(OneClass::methodToInvoke); //Get the underlying user or the result of Try.of(theSupplier).get()
+//Get the user. Throws exception if this is a failure
+currentUser.get();
+
+//Get the user or return null if this is a failure
+currentUser.getOrNull();
+
+//Get the user or return the given user if this is a failure
+currentUser.getOrElse(User.builder()[...].build());
+
+//Get the user or execute myInstruction() if this is a failure
+currentUser.getOrElse(() -> myInstruction());
+
+//Get the user or throws a new exception if this is a failure
+currentUser.getOrElseThrow(() -> new RuntimeException())
+        
+//Get the underlying user or the result of Try.of(theSupplier).get()
+currentUser.getOrElseTry(OneClass::methodToInvoke);
+
+//Get the underlying left member. Throws exception if this is a Success.
+currentUser.getFailure();
 ```
 In this example, if this is a failure, `client.user().getCurrentUser()` will return a `CallResult.Failure`,
 otherwise it will return a `CallResult.Success`.
@@ -46,6 +60,6 @@ currentUser.isFailure();
 currentUser.isEmpty();
 ```
 
-Many other methods are available in the CallResult api, like `peek()`, `bimap()`, `flatMap()`, `orElse()`, `fold()`, `toOption()`, `toJavaOptional()` ...
+Many other methods are available in the CallResult api, like `peek()`, `peekFailure()`, `bimap()`, `flatMap()`, `orElse()`, `fold()`, `toOption()`, `toJavaOptional()` ...
 
 For more information on the `CallResult` class you can also check the [javadoc](https://bad-pop.github.io/jcoinbase/sites/javadoc/0.0.1/com/github/badpop/jcoinbase/control/CallResult.html)
