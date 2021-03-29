@@ -5,7 +5,7 @@ This class is present in JCoinbase since version 0.0.1.
 
 >_Please note that CallResult, is a simplified version of the vavr `Either` and provide you a powerful API based on lambdas.
 Thus, you are not dependent on vavr if you do not wish to use it._
-
+x
 ## CallResult usage example
 For example, if a method returns a `CallResult<Seq<CoinbaseError>, User>`, then you will either have a 
 `Seq` of `CoinbaseError` or a `User`. Then you can access the left or the right member using the CallResult API.
