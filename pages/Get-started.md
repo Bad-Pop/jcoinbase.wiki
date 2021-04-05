@@ -4,14 +4,14 @@
 <dependency>
     <groupId>com.github.bad-pop</groupId>
     <artifactId>jcoinbase</artifactId>
-    <version>0.0.1</version>
+    <version>0.2.0</version>
 </dependency>
 ```
 
 ## Gradle
 
 ```groovy
-compile 'com.github.bad-pop:jcoinbase:0.0.1'
+compile 'com.github.bad-pop:jcoinbase:0.2.0'
 ```
 
 ## Usage
